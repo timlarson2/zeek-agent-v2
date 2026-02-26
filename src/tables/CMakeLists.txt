@@ -5,6 +5,7 @@ include(BPF)
 endif ()
 
 add_subdirectory(files)
+add_subdirectory(ics_protocols)
 add_subdirectory(processes)
 add_subdirectory(sockets)
 add_subdirectory(system_logs)
